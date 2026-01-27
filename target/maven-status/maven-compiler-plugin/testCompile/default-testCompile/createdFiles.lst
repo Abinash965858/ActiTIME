@@ -1,2 +1,3 @@
 basetest\BaseTest.class
+testcases\TC_Demo.class
 testcases\TC_Login.class
